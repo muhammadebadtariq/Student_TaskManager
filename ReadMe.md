@@ -56,7 +56,7 @@ Student_TaskManager/
 | Role | Name | GitHub |
 | --- | --- | --- |
 | Student 1 | Muhammad Ebad Tariq | [@muhammadebadtariq](https://github.com/muhammadebadtariq) |
-| Student 2 | Your partner's name | @partner-username |
+| Student 2 | Afnan Fatima | [@afnanfatima123](https://github.com/afnanfatima123) |
 
 ## Git Workflow
 
@@ -94,11 +94,9 @@ Student_TaskManager/
 
 ## Screenshots
 
-Add your screenshots to a `screenshots/` folder and link them here.
-
 | Light theme | Dark theme |
 | --- | --- |
-| ![Light theme](screenshots/light.png) | ![Dark theme](screenshots/dark.png) |
+| ![Light theme](SS/DayMode.png) | ![Dark theme](SS/NightMode.png) |
 
 ## Version History
 
@@ -110,7 +108,7 @@ Add your screenshots to a `screenshots/` folder and link them here.
 ## Contributors
 
 - **Muhammad Ebad Tariq** ([@muhammadebadtariq](https://github.com/muhammadebadtariq)): project setup, page structure and task form
-- **Student 2** ([@afnanfatima123](https://github.com/afnanfatima123)): styling and task logic
+- **Afnan Fatima** ([@afnanfatima123](https://github.com/afnanfatima123)): styling and task logic
 
 ---
 
